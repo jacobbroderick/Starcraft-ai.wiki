@@ -1,6 +1,6 @@
 Welcome to the Starcraft-ai wiki!
 
-#This is the Updates Page:
+#Updates Page:
 
 ##Fall 2016:
 
