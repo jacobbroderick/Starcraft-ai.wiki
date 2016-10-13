@@ -10,4 +10,6 @@ Planning with teammates about the requirements document and discussing problem s
 
 Had some clarification issues with some details in the problem statement. Client was also on vacation so could not verify whether the document fit his criteria early enough
 
+
+
 [Home](https://github.com/jacobbroderick/Starcraft-ai/wiki)
