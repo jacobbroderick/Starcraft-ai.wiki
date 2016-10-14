@@ -1,7 +1,7 @@
 ##Recent Updates:
 
-###Kristen Patterson:
+Kristen Patterson:
 
-###Jacob Broderick:
+Jacob Broderick:
 
-###Brandon Chatham:
+Brandon Chatham:
