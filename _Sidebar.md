@@ -1,7 +1,7 @@
 ##Recent Updates:  
 Kristen Patterson:  
-[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Kristen-Patterson-Update-Week-1)  
+[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Kristen-Patterson-Update-Week-3)  
 Jacob Broderick:  
-[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Jacob-Broderick-Update-Week-1)  
+[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Jacob-Broderick-Update-Week-3)  
 Brandon Chatham:  
-[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Brandon-Chatham-Update-Week-1)  
+[F16 Week 3](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Brandon-Chatham-Update-Week-3)  
