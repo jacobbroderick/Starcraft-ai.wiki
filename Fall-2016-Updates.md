@@ -4,7 +4,7 @@
 [Brandon Chatham](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Brandon-Chatham-Update-Week-3)  
   
 #Week 4:  
-  
-  
-  
+[Kristen Patterson](https://github.com/jacobbroderick/Starcraft-ai/wiki/Fall-2016-Kristen-Patterson-Update-Week-4)  
+[Jacob Broderick]()  
+[Brandon Chatham]()  
 [Home](https://github.com/jacobbroderick/Starcraft-ai/wiki)
