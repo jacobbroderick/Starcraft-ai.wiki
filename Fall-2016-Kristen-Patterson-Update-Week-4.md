@@ -1,4 +1,4 @@
-#Work for this week  
-#Work for the previous week  
-#Problems encountered  
+##Work for the previous week:  
+##Work for the next week:  
+##Problems encountered:  
 [Home]()
