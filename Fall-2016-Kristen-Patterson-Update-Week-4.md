@@ -4,4 +4,4 @@ Last week our group had met with our client and had him look over our problem st
 Next week we need to get our client to sign our final draft of the problem statement. We also are going to have a rough draft of a requirements document by Wednesday to have ample time to set up a meeting to discuss with the client.  
 ##Problems encountered:  
 We had a problem when scheduling our meeting with the client as not all the group members were able to attend. I also had trouble figuring out why apostrophes would not show up properly on our tex document.  
-[Home]()
+[Home](https://github.com/jacobbroderick/Starcraft-ai/wiki)
